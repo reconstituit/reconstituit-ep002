@@ -1,0 +1,28 @@
+name: hugging face
+# rulează un script care apelează Space-uri ZeroGPU; rezultatul: renders:<dest>/
+on:
+  workflow_dispatch:
+    inputs:
+      cmd: {description: "script + argumente (python scripts/...)", required: true}
+      dest: {description: "folder pe renders", required: true}
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install -q gradio_client pillow numpy huggingface_hub
+      - env:
+          HF_TOKEN: ${{ secrets.HF_WRITE_TOKEN || secrets.HF_TOKEN }}
+          CMD: ${{ inputs.cmd }}
+        run: |
+          echo "token: ${#HF_TOKEN} caractere"
+          mkdir -p out; python -u $CMD
+      - if: always()
+        env: {DEST: "${{ inputs.dest }}"}
+        run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          cp -r out /tmp/pub; for k in 1 2 3 4 5; do git fetch -q --depth 1 origin renders && git worktree add -f /tmp/r$k FETCH_HEAD && cd /tmp/r$k && mkdir -p "$DEST" && cp -r /tmp/pub/. "$DEST/" && git add -A && git commit -qm "$DEST" && git push -q origin HEAD:renders && exit 0; cd -; sleep $((RANDOM%9+2)); done; exit 1
