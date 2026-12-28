@@ -1,0 +1,376 @@
+[
+ {
+  "id": "a1",
+  "text": "Iulie, două mii unsprezece. Un tren de marfă oprește la Giurgiu, în ultima gară dinainte de graniță."
+ },
+ {
+  "id": "a2",
+  "text": "Un ceferist merge pe lângă vagoane. La al treisprezecelea, se oprește."
+ },
+ {
+  "id": "a3",
+  "text": "Sigiliul e rupt. Ușa e deschisă."
+ },
+ {
+  "id": "a4",
+  "text": "Dinăuntru lipsesc patru lăzi. În ele erau focoase pentru rachete."
+ },
+ {
+  "id": "a5",
+  "text": "Iar trenul acesta are pază. Zece jandarmi înarmați."
+ },
+ {
+  "id": "a6",
+  "text": "Niciun anchetator nu poate spune unde s-a deschis ușa."
+ },
+ {
+  "id": "a7",
+  "text": "Și nici hoții nu știu încă ce au furat."
+ },
+ {
+  "id": "b1",
+  "text": "Ca să afli unde s-a deschis, trebuie să refaci drumul."
+ },
+ {
+  "id": "b2",
+  "text": "Vineri după-amiază, din uzina de armament de la Zărnești pleacă mai multe vagoane încărcate. Într-unul sunt patru lăzi cu focoase. Merg, cu acte în regulă, la o firmă din Bulgaria."
+ },
+ {
+  "id": "b3",
+  "text": "Focosul e vârful rachetei. Piesa mică ce hotărăște când explodează restul."
+ },
+ {
+  "id": "b4",
+  "text": "Ușa se închide. Pe ea se pune un sigiliu."
+ },
+ {
+  "id": "b5",
+  "text": "Un sigiliu nu oprește pe nimeni. Doar îți spune dacă a umblat cineva."
+ },
+ {
+  "id": "b6",
+  "text": "De oprit hoții trebuie să se ocupe jandarmii. Regula e simplă: când trenul stă, ei patrulează în jurul vagoanelor."
+ },
+ {
+  "id": "b7",
+  "text": "Pe hârtie, ar trebui să fie câte doi la fiecare vagon."
+ },
+ {
+  "id": "b8",
+  "text": "În realitate, toți zece călătoresc în primul vagon, lângă locomotivă."
+ },
+ {
+  "id": "b9",
+  "text": "Între ei și vagonul treisprezece sunt alte unsprezece vagoane. De acolo, ușa nu se vede."
+ },
+ {
+  "id": "b10",
+  "text": "La două noaptea, trenul iese din Brașov."
+ },
+ {
+  "id": "c1",
+  "text": "La Predeal stă o oră. În întuneric."
+ },
+ {
+  "id": "c2",
+  "text": "Coboară la câmpie și trece de București."
+ },
+ {
+  "id": "c3",
+  "text": "La Rădulești, în Teleorman, stă aproape trei ore, până i se schimbă locomotiva."
+ },
+ {
+  "id": "c4",
+  "text": "Apoi se mai oprește o dată. În câmp, lângă satul Stănești. Un sfert de oră."
+ },
+ {
+  "id": "c5",
+  "text": "În total, vreo zece opriri și încetiniri. În oricare dintre ele se putea deschide ușa."
+ },
+ {
+  "id": "c6",
+  "text": "Dar numai una nu era în program."
+ },
+ {
+  "id": "d1",
+  "text": "La Stănești, lângă linie, așteaptă o mașină. Mecanicul duce spre ea niște canistre."
+ },
+ {
+  "id": "d2",
+  "text": "Jandarmii îl văd. Își notează numărul mașinii. Și atât."
+ },
+ {
+  "id": "d3",
+  "text": "A doua zi, mecanicul recunoaște."
+ },
+ {
+  "id": "d4",
+  "voice": "xHIzJ4zBhlGcvJscsdON",
+  "text": "[tired, ashamed] Am oprit ca să vând motorină."
+ },
+ {
+  "id": "d5",
+  "text": "Șaptezeci de litri."
+ },
+ {
+  "id": "d6",
+  "text": "Un tren cu armament, oprit în câmp, lângă o mașină. Pare că s-a aflat tot."
+ },
+ {
+  "id": "d7",
+  "text": "Pe șosele apar filtre. Pe cer, elicoptere."
+ },
+ {
+  "id": "d8",
+  "text": "Apare și o versiune ca în filme. Trenul încetinește. Cineva sare pe scara vagonului, din mers. Rupe sigiliul, trage ușa și aruncă lăzile în câmp."
+ },
+ {
+  "id": "d9",
+  "text": "Numai că, în câmp, lăzile nu sunt."
+ },
+ {
+  "id": "d10",
+  "text": "Motorina explică oprirea. Nu explică furtul."
+ },
+ {
+  "id": "e1",
+  "text": "Duminică, știrea face înconjurul lumii. Lipsesc șaizeci și patru de focoase."
+ },
+ {
+  "id": "e2",
+  "text": "Autoritățile spun că nu e niciun pericol. Un fost șef al Statului Major spune că ar putea fi."
+ },
+ {
+  "id": "e3",
+  "text": "Cine răspunde? Producătorul arată spre cumpărător."
+ },
+ {
+  "id": "e4",
+  "text": "Cumpărătorul angajase calea ferată."
+ },
+ {
+  "id": "e5",
+  "text": "Calea ferată ceruse pază."
+ },
+ {
+  "id": "e6",
+  "text": "Iar paza e trimisă la audieri."
+ },
+ {
+  "id": "e7",
+  "text": "Apoi, din Bulgaria, vine o corectură. Nu șaizeci și patru. Optzeci."
+ },
+ {
+  "id": "e8",
+  "text": "Era adevărat. Statul căuta mai puține focoase decât se pierduseră."
+ },
+ {
+  "id": "e9",
+  "text": "Anchetatorii se gândesc la un furt pus la cale din interior. Cine altcineva putea ști ce e în vagonul treisprezece?"
+ },
+ {
+  "id": "f1",
+  "text": "Zece jandarmi stau în fața procurorilor militari, la București."
+ },
+ {
+  "id": "f2",
+  "text": "Acuzația e grea. La Rădulești, trei ore, în loc să patruleze, s-ar fi uitat la televizor."
+ },
+ {
+  "id": "f3",
+  "text": "Dar ei spun ceva. Ceva care îi apără."
+ },
+ {
+  "id": "f4",
+  "voice": "Z1I8XGyUmANP9h72LN2z",
+  "text": "[firm, defensive] Înainte de asta, am verificat sigiliile. Erau întregi."
+ },
+ {
+  "id": "f5",
+  "text": "Dacă e așa, ușa s-a deschis după Rădulești. Spre sud. Spre Giurgiu."
+ },
+ {
+  "id": "f6",
+  "text": "Iar lăzile apar în nord."
+ },
+ {
+  "id": "g1",
+  "text": "Luni seara, lângă Chitila, de cealaltă parte a Bucureștiului."
+ },
+ {
+  "id": "g2",
+  "text": "La marginea unei păduri e o fântână secată. Pe fundul ei, trei lăzi. Încă închise."
+ },
+ {
+  "id": "g3",
+  "text": "A patra e pe o stradă din Chitila. Lemnul e ars. Înăuntru, nimic."
+ },
+ {
+  "id": "g4",
+  "text": "Focoasele din ea sunt într-un sac de rafie, printre tufișuri. Nouăsprezece."
+ },
+ {
+  "id": "g5",
+  "text": "Trebuiau să fie douăzeci."
+ },
+ {
+  "id": "g6",
+  "text": "Detectoarele de metale nu ajută, fiindcă focosul nu e din fier. Așa că oamenii îl caută cu mâna, palmă cu palmă."
+ },
+ {
+  "id": "g7",
+  "text": "Dar pe hartă e o problemă și mai mare."
+ },
+ {
+  "id": "g8",
+  "text": "Chitila vine înainte de Rădulești."
+ },
+ {
+  "id": "g9",
+  "text": "Trenul trecuse deja de ea când jandarmii spun că sigiliile erau întregi."
+ },
+ {
+  "id": "g10",
+  "text": "Ori lăzile s-au întors din drum. Ori ușa era deja deschisă."
+ },
+ {
+  "id": "h1",
+  "text": "În noaptea aceea, polițiștii intră în case și ridică paisprezece oameni. Urmează audieri, detectorul de minciuni, urme genetice."
+ },
+ {
+  "id": "h2",
+  "text": "Apoi se face liniște. Trece un an."
+ },
+ {
+  "id": "h3",
+  "text": "În august, două mii doisprezece, procurorii spun, în sfârșit, cum cred că a fost."
+ },
+ {
+  "id": "h4",
+  "text": "Trenul stă în stația Chitila. Ora n-am găsit-o nicăieri. După traseu, credem că era dimineață."
+ },
+ {
+  "id": "h5",
+  "text": "Cineva vine pe lângă linie."
+ },
+ {
+  "id": "h6",
+  "text": "Cum au ajuns la ușă și cu ce au rupt sigiliul, nu scrie în nimic din ce am găsit. Știm doar ce urmează."
+ },
+ {
+  "id": "h7",
+  "text": "O ladă cade pe pietre. Apoi încă una. Patru."
+ },
+ {
+  "id": "h8",
+  "text": "Hoții iau un ciocan și deschid una. Nu știu că lovesc într-o ladă cu focoase."
+ },
+ {
+  "id": "h9",
+  "text": "Le urcă într-o căruță și le duc pe un teren viran, lângă casă."
+ },
+ {
+  "id": "h10",
+  "text": "Procurorii spun și cine erau. Doi frați."
+ },
+ {
+  "id": "h11",
+  "text": "Unul avea cincisprezece ani. Celălalt, doisprezece."
+ },
+ {
+  "id": "h12",
+  "text": "În presă se scrisese că o ladă are peste o sută de kilograme. După calculul nostru, avea cam douăzeci și cinci."
+ },
+ {
+  "id": "h13",
+  "text": "Destul de ușoară pentru doi copii."
+ },
+ {
+  "id": "i1",
+  "text": "A doua zi, undeva în Chitila, merge un televizor."
+ },
+ {
+  "id": "i2",
+  "voice": "ZGBaL8WVOi4DAUrc3Lgh",
+  "text": "[news anchor, neutral] Patru lăzi cu focoase pentru rachete au dispărut dintr-un tren."
+ },
+ {
+  "id": "i3",
+  "text": "Așa află ce au furat."
+ },
+ {
+  "id": "i4",
+  "text": "Și se tem că vor exploda."
+ },
+ {
+  "id": "i5",
+  "text": "Le cară mai departe de casă. Dar tot lângă calea ferată."
+ },
+ {
+  "id": "j1",
+  "text": "Acum, întoarce-te la Rădulești. Trei ore. Zece jandarmi. Și, spune acuzația, un televizor."
+ },
+ {
+  "id": "j2",
+  "text": "Dacă procurorii au dreptate, cele patru lăzi nu mai erau de mult în tren."
+ },
+ {
+  "id": "j3",
+  "text": "Ușa se deschisese la Chitila. Iar trenul a mai mers peste o sută de kilometri până când a observat cineva."
+ },
+ {
+  "id": "k1",
+  "text": "Mecanicul și ajutorul lui au fost dați afară. Pentru motorină."
+ },
+ {
+  "id": "k2",
+  "text": "Fratele mai mare a fost trimis în judecată, pentru furt și pentru materiale explozive."
+ },
+ {
+  "id": "k3",
+  "text": "În două mii treisprezece au fost trimiși în judecată și jandarmi, până la gradul de colonel. Acuzația: neglijență."
+ },
+ {
+  "id": "k4",
+  "text": "Cum s-au încheiat procesele, n-am reușit să aflăm. Așa că nu spunem că sunt vinovați."
+ },
+ {
+  "id": "k5",
+  "text": "Rămâne focosul care lipsea."
+ },
+ {
+  "id": "k6",
+  "text": "L-au găsit marți, la trei zile după furt, într-un puț din Chitila. Ca să-l scoată, a fost nevoie de o vidanjă."
+ },
+ {
+  "id": "k7",
+  "text": "Elicoptere. Procurori militari. Servicii secrete."
+ },
+ {
+  "id": "k8",
+  "text": "Și, la capătul drumului, o groapă cu apă murdară și o bucată de metal cât palma."
+ },
+ {
+  "id": "k9",
+  "text": "Firma din Bulgaria a explicat și de ce le aștepta. Erau focoase vechi. Mergeau la reparat."
+ },
+ {
+  "id": "k10",
+  "text": "Un sigiliu nu oprește pe nimeni. Doar îți spune că ai ajuns prea târziu."
+ },
+ {
+  "id": "X1",
+  "voice": "2oBd4LIqqX6f8Wg1fXX2",
+  "text": "[alarmed] Sigiliul e rupt! Veniți repede aici!"
+ },
+ {
+  "id": "X2",
+  "voice": "Z1I8XGyUmANP9h72LN2z",
+  "text": "[low, suspicious] Notează numărul mașinii."
+ },
+ {
+  "id": "X3",
+  "voice": "xHIzJ4zBhlGcvJscsdON",
+  "text": "[tense, over the radio] Nouăsprezece. Mai lipsește unul."
+ }
+]
