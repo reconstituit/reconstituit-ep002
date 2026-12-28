@@ -40,6 +40,10 @@
   "text": "Focosul e vârful rachetei. Piesa mică ce hotărăște când explodează restul."
  },
  {
+  "id": "b3a",
+  "text": "Trenul e unul obișnuit de marfă. Doar câteva vagoane duc armament. Celelalte, orice altceva."
+ },
+ {
   "id": "b4",
   "text": "Ușa se închide. Pe ea se pune un sigiliu."
  },
@@ -64,6 +68,10 @@
   "text": "Între ei și vagonul treisprezece sunt alte unsprezece vagoane. De acolo, ușa nu se vede."
  },
  {
+  "id": "b9a",
+  "text": "Întâi, vagoanele stau în triajul din Brașov. Păzite."
+ },
+ {
   "id": "b10",
   "text": "La două noaptea, trenul iese din Brașov."
  },
@@ -82,6 +90,10 @@
  {
   "id": "c4",
   "text": "Apoi se mai oprește o dată. În câmp, lângă satul Stănești. Un sfert de oră."
+ },
+ {
+  "id": "c4a",
+  "text": "La trei și jumătate după-amiaza ajunge la Giurgiu. Abia acolo se uită cineva la ușă."
  },
  {
   "id": "c5",
@@ -125,6 +137,10 @@
   "text": "Apare și o versiune ca în filme. Trenul încetinește. Cineva sare pe scara vagonului, din mers. Rupe sigiliul, trage ușa și aruncă lăzile în câmp."
  },
  {
+  "id": "d8a",
+  "text": "Iar jandarmii, toți în primul vagon, n-ar fi avut cum să vadă."
+ },
+ {
   "id": "d9",
   "text": "Numai că, în câmp, lăzile nu sunt."
  },
@@ -135,6 +151,10 @@
  {
   "id": "e1",
   "text": "Duminică, știrea face înconjurul lumii. Lipsesc șaizeci și patru de focoase."
+ },
+ {
+  "id": "e1a",
+  "text": "Sunt făcute pentru rachete de o sută douăzeci și doi de milimetri. Din acelea care pleacă dintr-un camion, una după alta."
  },
  {
   "id": "e2",
@@ -202,6 +222,10 @@
   "text": "La marginea unei păduri e o fântână secată. Pe fundul ei, trei lăzi. Încă închise."
  },
  {
+  "id": "g2a",
+  "text": "Cine le-a aruncat acolo nu s-a uitat în ele."
+ },
+ {
   "id": "g3",
   "text": "A patra e pe o stradă din Chitila. Lemnul e ars. Înăuntru, nimic."
  },
@@ -216,6 +240,10 @@
  {
   "id": "g6",
   "text": "Detectoarele de metale nu ajută, fiindcă focosul nu e din fier. Așa că oamenii îl caută cu mâna, palmă cu palmă."
+ },
+ {
+  "id": "g6a",
+  "text": "În ajutor vin și oameni de la serviciile secrete."
  },
  {
   "id": "g7",
@@ -282,6 +310,10 @@
   "text": "În presă se scrisese că o ladă are peste o sută de kilograme. După calculul nostru, avea cam douăzeci și cinci."
  },
  {
+  "id": "h12a",
+  "text": "Douăzeci de focoase au vreo paisprezece kilograme. Restul e lemn și tablă."
+ },
+ {
   "id": "h13",
   "text": "Destul de ușoară pentru doi copii."
  },
@@ -319,12 +351,20 @@
   "text": "Ușa se deschisese la Chitila. Iar trenul a mai mers peste o sută de kilometri până când a observat cineva."
  },
  {
+  "id": "j3a",
+  "text": "Dacă e așa, zece oameni păzeau un furt care se terminase."
+ },
+ {
   "id": "k1",
   "text": "Mecanicul și ajutorul lui au fost dați afară. Pentru motorină."
  },
  {
   "id": "k2",
   "text": "Fratele mai mare a fost trimis în judecată, pentru furt și pentru materiale explozive."
+ },
+ {
+  "id": "k2a",
+  "text": "Cinci jandarmi fuseseră puși sub acuzare la unsprezece zile după furt."
  },
  {
   "id": "k3",
