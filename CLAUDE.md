@@ -30,3 +30,4 @@ TikTok a respins „cumpărătorul” la Promote, contestația la fel, iar clipu
 - **„Fochistul” (TikTok, 44 s)**: `build.py fochist`, trimis. Urmează „Zece jandarmi” și „Ciocanul”, după `r_cade_v` (core 52492096884).
 - Regulă (proprietarul, 11:32–11:37): primește doar filme complete, niciodată probe sau stadii.
 - Miniaturi noi (proprietarul, 11:49: ideea cu ceferistul care strigă + o replică din video): `ep002_4_veniti`, `_5_erupt`, `_6_lazi`. **Aleasă (12:12): `_5_erupt` „E RUPT!”, fără test A/B.** Titlul: propus nr. 1, neconfirmat.
+- **4K cerut (proprietarul, 12:15, înlocuiește „fără 4K”)**: `render.yml` tag `ep002-4k-1`, run 52499186131. `r_cade_v` (core 52492096884) anulat ca să elibereze locurile; se reia cu „rerun failed jobs” după 4K. Upload: varianta 4K, unlisted.
