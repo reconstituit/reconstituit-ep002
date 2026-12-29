@@ -36,7 +36,7 @@ S={
 "d3":[(0,"i","d3_mec",{"m":"in","dust":1})],
 "d4":[(0,"v","d4_face",{"dlg":1})],
 "d5":[(0,"g","litri",{})],
-"d6":[(0,"t","r_stanesti2",{"m":"in"}),(2.9,"i","d1_far",{"src":"d1_cans","m":"left"})],
+"d6":[(0,"t","r_stanesti2",{"m":"in"}),(2.9,"i","d1_far",{"m":"left"})],
 "d7":[(0,"v","d7_road",{}),(1.8,"v","d7_heli",{})],
 "d8":[(0,"g","ipoteza",{}),(2.3,"v","d8_jump",{"hyp":1}),(5.0,"i","d8_grip",{"m":"in","hyp":1}),(7.2,"v","d8_throw",{"hyp":1})],
 "d8a":[(0,"t","r_vagon1",{"m":"in"})],
