@@ -73,7 +73,7 @@ def mix():
     def put(b,x,t,g=1.): i=max(0,int(t*SR)); n=min(len(x),N-i); b[i:i+n]+=x[:n]*g
     for a,x in parts: put(v,x,a); act[int(a*SR):int(a*SR)+len(x)]=1
     me=pyln.Meter(SR); v*=10**((-16-me.integrated_loudness(v))/20)
-    m=getattr(HT,"vault_run")(TOT+9)[:N]; m=m*10**((-16-me.integrated_loudness(m))/20); du=fftconvolve(act,np.ones(int(.3*SR))/int(.3*SR),"same").clip(0,1); m=fades(m,.02,.5)*10**((-10.5+4*(1-du))/20)
+    m=getattr(HT,"heist" if W_=="tiktok" else "vault_run")(TOT+9)[:N]; m=m*10**((-16-me.integrated_loudness(m))/20); du=fftconvolve(act,np.ones(int(.3*SR))/int(.3*SR),"same").clip(0,1); m=fades(m,.02,.5)*10**((-10.5+4*(1-du))/20)
     q=np.arange(int(2.2*SR))/SR; f=34+38*np.exp(-q*8); h=np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-q*2.6)*np.minimum(1,q/.006); h=np.tanh(h*1.8)*.6
     for c in HIT: put(fx,h,c-.02,.55)
     S=([] if W_!="tiktok" else [("hammer_crate",0,edl.HIT0-.05,-15),("hammer_crate",0,.70,-16),("tick","s_palm",.2,-33)])+[("train_pass","s_train",0,-22),("steps_ballast","s_guards",0,-29),("wagon_door","s_door",.05,-25),("tick","s_tv",.1,-36),("police_radio","s_agents",0,-30),("cart","s_cart",0,-27),("phone_line","s_news",0,-38),("cell_door","k_cell",.12,-15),("furnace","k_fire",0,-27),("wind_forest","k_depot",0,-29),("tick","k_seal",.1,-34),("phone_line","k_phone",0,-33),("lab_hum","k_lab",0,-34),("snow_steps","k_arrest",0,-29),("police_radio","k_arrest",.3,-35),("court_room","k_court",0,-33),("paper","k_money",.3,-32)]
