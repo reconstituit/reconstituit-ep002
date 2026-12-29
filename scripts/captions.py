@@ -1,10 +1,8 @@
 """Subtitrare RO din cronologie: textul scris corect, timpii din transcriere."""
 import sys,re; sys.path.insert(0,"video"); import tl
-L,_,_=tl.build(); D={"X1":"Unde sunt lacătele?","X2":"Și unde le duci?","X3":"În Spania. Mai mult nu te interesează.","X4":"Nu interveniți. Repet: nu interveniți.","X5":"Asta nu. N-am cui s-o dau.","X7":"Poliția! Deschideți!"}
-R=[("Ianuarie, două mii nouă","Ianuarie 2009"),("Ianuarie, două mii unsprezece","Ianuarie 2011"),("două mii treisprezece","2013"),("două mii doisprezece","2012"),("Douăzeci și șapte decembrie. Șase dimineața","27 decembrie. 6 dimineața"),("Douăzeci și opt ianuarie. Zece și jumătate dimineața","28 ianuarie. 10:30 dimineața"),("douăzeci și trei ianuarie","23 ianuarie"),("trei decembrie","3 decembrie"),
-("șaptezeci și șase de mii","76.000"),("douăzeci și două de mii","22.000"),("șase sute cincizeci de mii","650.000"),("cinci sute de mii","500.000"),("Două mii cinci sute de euro","2.500 de euro"),("O mie, pistolul","1.000, pistolul"),("zece mii","10.000"),
-("șaizeci și două","62"),("cincizeci și una","51"),("Patruzeci și unu","41"),("Treizeci și cinci","35"),("douăzeci și șapte","27"),("șaptezeci de metri","70 de metri"),("două sute de metri","200 de metri"),("sunt numai treizeci","sunt numai 30"),("treizeci de metri","30 de metri"),("un metru și treizeci înălțime","1,30 metri înălțime"),
-("douăzeci, treizeci de minute","20, 30 de minute"),("douăzeci de pistoale","20 de pistoale"),("peste douăzeci de","peste 20 de"),("paisprezece ofițeri","14 ofițeri"),("treisprezece arme","13 arme"),("Cincisprezece ani. Paisprezece. Paisprezece","15 ani. 14. 14"),("alte cincisprezece","alte 15"),("doisprezece ani","12 ani"),("unsprezece","11")]
+L,_,_=tl.build(); D={k:re.sub(r"^\[[^\]]*\] ","",v["t"]) for k,v in tl.V.items() if k in ("X1","X2","X3","d4","f4","i2")}
+R=[("Iulie, două mii unsprezece","Iulie 2011"),("August, două mii doisprezece","August 2012"),("În august, două mii doisprezece","În august 2012"),("două mii treisprezece","2013"),("al treisprezecelea","al 13-lea"),("vagonul treisprezece","vagonul 13"),
+("o sută douăzeci și doi de milimetri","122 de milimetri"),("șaizeci și patru","64"),("Optzeci","80"),("Șaptezeci de litri","70 de litri"),("La două noaptea","La 2 noaptea"),("La trei și jumătate după-amiaza","La 15:30"),("alte unsprezece vagoane","alte 11 vagoane"),("Nouăsprezece","19"),("Trebuiau să fie douăzeci","Trebuiau să fie 20"),("paisprezece oameni","14 oameni"),("peste o sută de","peste 100 de"),("cam douăzeci și cinci","cam 25"),("Douăzeci de focoase","20 de focoase"),("vreo paisprezece kilograme","vreo 14 kilograme"),("cincisprezece ani","15 ani"),("Celălalt, doisprezece","Celălalt, 12"),("unsprezece zile","11 zile"),("Zece jandarmi","10 jandarmi")]
 def num(x):
     for a,b in R: x=x.replace(a,b)
     return x
@@ -23,4 +21,4 @@ for k in sorted((k for k in L if k in tl.V),key=lambda k:L[k][0]):
 for i,(a,b,p) in enumerate(rows):
     if len(p)>42: w=p.split(); j=min(range(1,len(w)),key=lambda j:abs(len(" ".join(w[:j]))-len(p)/2)); p=" ".join(w[:j])+"\n"+" ".join(w[j:])
     out.append(f"{i+1}\n{f(a)} --> {f(b)}\n{p}\n")
-open("episodes/publish/001-captions-ro.srt","w").write("\n".join(out)); print(len(out),max(len(l) for o in out for l in o.split("\n")))
+open("episodes/publish/002-captions-ro.srt","w").write("\n".join(out)); print(len(out),max(len(l) for o in out for l in o.split("\n")))
