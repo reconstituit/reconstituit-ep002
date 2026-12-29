@@ -31,9 +31,9 @@ FOCHIST=dict(name="fochistul",speed=1.08,head=("10 LUNI ÎNCHIS","PENTRU UN FURT
 ("k2",0,99,"Era fochistul unei unități militare. Omul de la cazane. Într-o noapte de ianuarie, cineva golește depozitul.",[("k_fire",.5,1.0,1.08,1.0),("k_fire",.5,1.4,1.55,1.0,"Omul",1.8),("k_depot",.5,1.0,1.12,1.0,"Într-o")],{"tag":"IANUARIE 2009 · CIOROGÂRLA"}),
 ("f_e1",0,13,"Procurorii cred că numai cineva familiarizat cu locul putea să umble așa la sigiliu.",[("k_seal",.5,1.0,1.12,1.0),("k_seal",.5,1.5,1.65,1.0,"putea",2.2)],{}),
 ("f_e6",9,20,"Întreba mereu ce mănâncă copiii lui. Răspunsul era același: margarină pe pâine.",[("k_phone",.5,1.0,1.1,1.0),("k_bread",.5,1.0,1.1,1.0,"Răspunsul")],{"note":"Așa a povestit el, ani mai târziu, la televizor."}),
-("k3",0,99,"Aproape un an mai târziu, poliția prinde alți oameni. Iar urmele se potrivesc.",[("k_arrest",.5,1.0,1.1,1.0),("k_lab",.5,1.4,1.6,1.0,"Iar",1.8)],{}),
-("f_h2",0,15,"Ianuarie 2011. Un tribunal militar îi condamnă pe cei trei pentru furt. 15 ani. 14. 14.",[("k_court",.5,1.0,1.06,1.0),("k_court",.5,1.3,1.45,1.0,"15",2.6)],{"big":("15 ANI","PENTRU FURT","15")}),
-("f_h4",0,14,"Abia în septembrie, judecătorii militari îi achită definitiv pe cei trei de acuzația de furt.",[("k_exit",.5,1.0,1.08,1.0)],{"note":"Au rămas condamnări pentru călcarea consemnului."}),
-("f_i1",0,15,"Fochistul a dat statul în judecată. A cerut 500.000 de euro. A primit zece mii.",[("k_cold",.5,1.0,1.08,1.0),("k_money",.5,1.0,1.12,1.0,"A")],{"end":1}),
+("k3",0,99,"Aproape un an mai târziu, poliția prinde alți oameni. Iar urmele se potrivesc.",[("k_arrest",.5,1.0,1.1,1.0),("k_lab",.5,1.4,1.6,1.0,"Iar",.2)],{}),
+("f_h2",0,15,"Ianuarie 2011. Un tribunal militar îi condamnă pe cei trei pentru furt. 15 ani. 14. 14.",[("k_court",.5,1.0,1.06,1.0),("k_court",.5,1.3,1.45,1.0,"15",1.9)],{"big":("15 ANI","PENTRU FURT","15")}),
+("f_h4",0,14,"Abia în septembrie, judecătorii militari îi achită definitiv pe cei trei de acuzația de furt.",[("k_exit",.5,1.0,1.08,1.0),("k_exit",.5,1.35,1.5,1.0,"definitiv",2.0)],{"note":"Au rămas condamnări pentru călcarea consemnului."}),
+("f_i1",0,15,"Fochistul a dat statul în judecată. A cerut 500.000 de euro. A primit zece mii.",[("k_cold",.5,1.0,1.08,1.0),("k_money",.5,1.0,1.12,1.0,"cerut"),("k_cold",.5,1.35,1.5,1.0,"primit",.8)],{"end":1}),
 ])
 HIT0=.17   # clipa în care ciocanul atinge lada

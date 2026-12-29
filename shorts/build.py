@@ -141,7 +141,7 @@ def frame(n):
 def draw(t,s):
     o=s["o"]; lab="DIALOG RECONSTITUIT" if o.get("dlg") else "RECONSTITUIRE"; C.set_source_rgba(0,0,0,.38); w=tw(lab,30,"Barlow Condensed"); C.rectangle(56,168,w+56,48); C.fill(); C.arc(78,192,6,0,7); C.set_source_rgba(*ORG,.9); C.fill(); C.move_to(94,202); C.set_source_rgba(1,1,1,.85); C.show_text(lab)
     if t<2.9:   # cârligul, vizibil din primul cadru
-        a=1 if t<2.6 else 1-(t-2.6)/.3; punch(0,t,W/2,430,.10); z=min(190,190*960/tw(E["head"][0],190)); txt(E["head"][0],W/2,420,z,RED,a); z2=min(120,120*960/tw(E["head"][1],120)); txt(E["head"][1],W/2,420+z2*1.22,z2,WH,a); C.restore()
+        a=1 if t<2.6 else 1-(t-2.6)/.3; punch(0,t,W/2,430,.04); z=min(190,190*960/tw(E["head"][0],190)); txt(E["head"][0],W/2,420,z,RED,a); z2=min(120,120*960/tw(E["head"][1],120)); txt(E["head"][1],W/2,420+z2*1.22,z2,WH,a); C.restore()
     q=t-s["t"]
     if o.get("big"):
         c=cue(s,o["big"][2])
