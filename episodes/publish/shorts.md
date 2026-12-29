@@ -10,3 +10,19 @@ Episodul complet e pe YouTube, linkul e în bio.
 Scenele sunt reconstituite după faptele din dosar.
 
 #ciorogarla #romania #documentar #cazreal #povestireale
+
+**Ciocanul** (41 s; YouTube Short „Ciocanul YouTube Short.mp4”, final „Povestea completă e pe canal”; Instagram „Ciocanul Instagram.mp4”, copertă `cover-ciocanul.jpg`). NU pe TikTok (focoase).
+YouTube, titlu: Au lovit cu ciocanul într-o ladă cu focoase de rachetă #shorts
+YouTube, descriere: Iulie 2011. Dintr-un tren păzit de zece jandarmi dispar patru lăzi. Episodul complet: „Cum au jefuit un tren păzit de jandarmi”, https://youtu.be/YzIQJ-E-KVM
+Instagram: Au lovit cu ciocanul într-o ladă plină cu focoase de rachetă. Și habar n-aveau ce e înăuntru.
+
+Iulie 2011: dintr-un tren păzit de zece jandarmi dispar patru lăzi. Cine le-a luat, spun procurorii, avea 15 și 12 ani.
+
+Episodul complet e pe YouTube, linkul e în bio.
+
+Scenele sunt reconstituite după faptele din presă. Versiunea despre furt e cea a procurorilor.
+
+#tren #romania #documentar #cazreal #povestireale
+
+**Zece jandarmi** (38 s; TikTok, fără arme sau focoase; copertă `cover-zece.jpg`). Se ține până se vede dacă „Fochistul” primește vizualizări.
+TikTok: Zece jandarmi păzeau trenul. Și totuși, l-au jefuit. Episodul complet e pe YouTube: Reconstituit #tren #romania #documentar #cazreal #povestireale

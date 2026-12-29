@@ -5,7 +5,7 @@ from scipy.io import wavfile
 from scipy.ndimage import minimum_filter1d,uniform_filter1d
 W_,A,CORE,OUT=sys.argv[1:5]; sys.path[:0]=["shorts","video",CORE+"/sound"]
 import edl,tl,heist_tracks as HT,voice_chain as VC
-E=dict(curat=edl.CURAT,fochist=edl.FOCHIST).get(W_,edl.TIKTOK); E=dict(E,end=("POVESTEA COMPLETĂ","E PE CANAL")) if W_=="tiktok_yt" else E; WV=json.load(open("shorts/voce.json")); SR=44100; FPS=30; W,H=1080,1920; rng=np.random.default_rng(4)
+E=dict(curat=edl.CURAT,fochist=edl.FOCHIST).get(W_,edl.TIKTOK); E=dict(E,end=("POVESTEA COMPLETĂ","E PE CANAL")) if W_=="tiktok_yt" else E; W_="tiktok" if W_=="tiktok_yt" else W_; WV=json.load(open("shorts/voce.json")); SR=44100; FPS=30; W,H=1080,1920; rng=np.random.default_rng(4)
 def load(p): return np.frombuffer(subprocess.check_output(["ffmpeg","-v","error","-i",p,"-ac","1","-ar",str(SR),"-f","f32le","-"]),np.float32).astype(np.float64)
 def loud(x):
     e=np.sqrt(np.convolve(x*x,np.ones(2205)/2205,"same")); q=e[e>e.max()*.12]; return 20*np.log10(np.sqrt(np.mean(q**2))+1e-9)
@@ -63,9 +63,13 @@ for s in SEG:
     for q,p in enumerate(s["shots"]):
         if len(p)>5 and p[5]: w[q]=s["t"]+s["T"][next(i for i,c in enumerate(s["tok"]) if nrm(c)==nrm(p[5]))]-.05-s0
     for p,u,v in zip(s["shots"],w,w[1:]): SH.append(dict(a=s0+u,b=s0+v,id=p[0],x=p[1],z0=p[2],z1=p[3],y=None,ss=p[6] if len(p)>6 else edl.SS.get(p[0],.15),seg=s))
+def _len(k):
+    c=cv2.VideoCapture(f"{A}/sclips/{k}.mp4"); return (c.get(7)-1)/c.get(5)
+for x in SH:   # niciun cadru înghețat: clipul începe mai devreme sau merge puțin mai lent
+    L,D=_len(x["id"]),x["b"]-x["a"]; x["ss"]=max(0.,min(x["ss"],L-D)); x["rt"]=min(1.,(L-x["ss"])/D)
 def cue(s,word): i=next(i for i,w in enumerate(s["tok"]) if nrm(w)==nrm(word)); return s["t"]+s["T"][i]
 HIT=[edl.HIT0]+[cue(s,s["o"]["big"][2]) for s in SEG if s["o"].get("big")]+[s["t"]+s["d"]-1.9 for s in SEG if s["o"].get("end")]
-print(W_,"durata",round(TOT,2),"planuri",len(SH),"cel mai lung",round(max(x["b"]-x["a"] for x in SH),2)); [print(f"{x['a']:6.2f}-{x['b']:6.2f} {x['id']}") for x in SH]
+print(W_,"durata",round(TOT,2),"planuri",len(SH),"cel mai lung",round(max(x["b"]-x["a"] for x in SH),2)); [print(f"{x['a']:6.2f}-{x['b']:6.2f} {x['id']} de la {x['ss']:.2f} viteza {x['rt']:.2f}") for x in SH]
 # ---------------- sunet
 def bp(x,a,b): return sosfilt(butter(2,[a,b],"bandpass",fs=SR,output="sos"),x)
 def mix():
@@ -132,7 +136,7 @@ def frame(n):
     t=n/FPS; i=next((i for i,x in enumerate(SH) if t<x["b"]),len(SH)-1); x=SH[i]
     if cache.get("i")!=i: cache.update(i=i,s=source(x))
     s,j=cache["s"]; u=(t-x["a"])/(x["b"]-x["a"]); X=x["x"] if not isinstance(x["x"],tuple) else x["x"][0]+(x["x"][1]-x["x"][0])*(3*u*u-2*u**3); z=(x["z0"]+(x["z1"]-x["z0"])*u)*(1+.09*np.exp(-(t-x["a"])*15)*(i>0)); hit=min((t-c for c in HIT if t>=c),default=9)
-    im=s[min(len(s)-1,int((t-x["a"]+x["ss"])*j))]; cx=X*im.shape[1]
+    im=s[min(len(s)-1,int(((t-x["a"])*x["rt"]+x["ss"])*j))]; cx=X*im.shape[1]
     h,w=im.shape[:2]; ch=h/z; cw=ch*W/H; cx=min(max(cx,cw/2),w-cw/2); cy=h*(x["y"] or (.5 if z<1.3 else .47)); cy=min(max(cy,ch/2),h-ch/2); sh=9*np.exp(-hit*9); dx,dy=sh*np.sin(t*91),sh*np.cos(t*77); k=H/ch
     f=cv2.warpAffine(im,np.float32([[k,0,W/2-cx*k+dx],[0,k,H/2-cy*k+dy]]),(W,H),flags=cv2.INTER_AREA if k<1 else cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT); f=cv2.LUT(f,LUT); f=cv2.multiply(f,VG,scale=1/255)
     if hit<.12 and t>.2: f=cv2.convertScaleAbs(f,alpha=1+.4*(1-hit/.12),beta=14*(1-hit/.12))
