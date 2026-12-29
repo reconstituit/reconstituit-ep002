@@ -5,7 +5,7 @@ from scipy.io import wavfile
 from scipy.ndimage import minimum_filter1d,uniform_filter1d
 W_,A,CORE,OUT=sys.argv[1:5]; sys.path[:0]=["shorts","video",CORE+"/sound"]
 import edl,tl,heist_tracks as HT,voice_chain as VC
-E=dict(curat=edl.CURAT,fochist=edl.FOCHIST,tren=edl.TREN).get(W_,edl.TIKTOK); E=dict(E,end=("POVESTEA COMPLETĂ","E PE CANAL")) if W_=="tiktok_yt" else E; W_="tiktok" if W_=="tiktok_yt" else W_; WV=json.load(open("shorts/voce.json")); SR=44100; FPS=30; W,H=1080,1920; rng=np.random.default_rng(4)
+E=dict(curat=edl.CURAT,fochist=edl.FOCHIST,tren=edl.TREN,tren_ig=dict(edl.TREN,end=edl.TIKTOK['end'])).get(W_,edl.TIKTOK); E=dict(E,end=("POVESTEA COMPLETĂ","E PE CANAL")) if W_=="tiktok_yt" else E; W_="tiktok" if W_=="tiktok_yt" else W_; W_="tren" if W_=="tren_ig" else W_; WV=json.load(open("shorts/voce.json")); SR=44100; FPS=30; W,H=1080,1920; rng=np.random.default_rng(4)
 def load(p): return np.frombuffer(subprocess.check_output(["ffmpeg","-v","error","-i",p,"-ac","1","-ar",str(SR),"-f","f32le","-"]),np.float32).astype(np.float64)
 def loud(x):
     e=np.sqrt(np.convolve(x*x,np.ones(2205)/2205,"same")); q=e[e>e.max()*.12]; return 20*np.log10(np.sqrt(np.mean(q**2))+1e-9)
