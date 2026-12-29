@@ -16,3 +16,8 @@ Livrare 1080p, fără 4K (proprietarul, 29 dec, 00:31). Fără teste: fiecare lu
 - Apoi: `randare` cu `tag=ep002-render-1`, `audit_text_imagine.py`, titlu, miniaturi, descriere.
 - Verificare text–imagine făcută pe cadre (146 de planuri); toate imaginile corectate sunt în `renders:img` (07:00), adâncimea lor rulează (`depth`). Mai lipsesc numai clipurile 3D.
 - Miniaturi: `thumbnails/ep002_1_vagon.jpg` (recomandată), `_2_sigiliu`, `_3_focoase`. Titlu, descriere, capitole: `episodes/publish/002-youtube.md`.
+
+## Short „ciocanul” (cerut de proprietar, 29 dec, 10:50; TikTok + Instagram)
+- Cârlig: ciocanul lovește lada cu focoase în primele 0,3 s; răsturnare: „doi frați, 15 și 12 ani”; final: „un focos tot lipsea”. ~35 s, cadre native verticale.
+- `shorts/edl.py` (planuri), `shorts/build.py` (`tiktok <assets> <core> out.mp4 [secunde]`; assets = renders ep002 + `sclips/`, `svoice/`), prompturi și generare: `reconstituit-ep001/ep002s/`, imagini `images/scurt/`, voce `core voices/ep002s`, `r_cade_v` (3D vertical).
+- Autorii erau minori: doar siluete și mâini. „Acuzația spune”, „ar fi fost”. Publicarea o face proprietarul.
