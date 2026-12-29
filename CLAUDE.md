@@ -24,3 +24,8 @@ Livrare 1080p, fără 4K (proprietarul, 29 dec, 00:31). Fără teste: fiecare lu
 
 ## Regulă TikTok (29 dec 2026, 11:01–11:15)
 TikTok a respins „cumpărătorul” la Promote, contestația la fel, iar clipul are zero vizualizări. Pe TikTok: **nicio armă, muniție sau focos în imagine, voce, text ori descriere.** Variante: tren `build.py curat` („Zece jandarmi”), Ciorogârla `reconstituit-ep001/shorts` `fochist` („Fochistul”). „Ciocanul” rămâne doar pentru Instagram.
+
+## Final (29 dec, 11:52)
+- **Episodul: Release `ep002-render-1`** (1080p, 8:53, −14 LUFS), verificat cap-coadă, trimis proprietarului. Așteaptă: titlul și miniatura.
+- **„Fochistul” (TikTok, 44 s)**: `build.py fochist`, trimis. Urmează „Zece jandarmi” și „Ciocanul”, după `r_cade_v` (core 52492096884).
+- Regulă (proprietarul, 11:32–11:37): primește doar filme complete, niciodată probe sau stadii.
