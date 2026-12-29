@@ -21,3 +21,6 @@ Livrare 1080p, fără 4K (proprietarul, 29 dec, 00:31). Fără teste: fiecare lu
 - Cârlig: ciocanul lovește lada cu focoase în primele 0,3 s; răsturnare: „doi frați, 15 și 12 ani”; final: „un focos tot lipsea”. ~35 s, cadre native verticale.
 - `shorts/edl.py` (planuri), `shorts/build.py` (`tiktok <assets> <core> out.mp4 [secunde]`; assets = renders ep002 + `sclips/`, `svoice/`), prompturi și generare: `reconstituit-ep001/ep002s/`, imagini `images/scurt/`, voce `core voices/ep002s`, `r_cade_v` (3D vertical).
 - Autorii erau minori: doar siluete și mâini. „Acuzația spune”, „ar fi fost”. Publicarea o face proprietarul.
+
+## Regulă TikTok (29 dec 2026, 11:01–11:15)
+TikTok a respins „cumpărătorul” la Promote, contestația la fel, iar clipul are zero vizualizări. Pe TikTok: **nicio armă, muniție sau focos în imagine, voce, text ori descriere.** Variante: tren `build.py curat` („Zece jandarmi”), Ciorogârla `reconstituit-ep001/shorts` `fochist` („Fochistul”). „Ciocanul” rămâne doar pentru Instagram.

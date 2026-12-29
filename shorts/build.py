@@ -5,7 +5,7 @@ from scipy.io import wavfile
 from scipy.ndimage import minimum_filter1d,uniform_filter1d
 W_,A,CORE,OUT=sys.argv[1:5]; sys.path[:0]=["shorts","video",CORE+"/sound"]
 import edl,tl,heist_tracks as HT,voice_chain as VC
-E=edl.TIKTOK; E=dict(E,end=("POVESTEA COMPLETĂ","E PE CANAL")) if W_=="tiktok_yt" else E; WV=json.load(open("shorts/voce.json")); SR=44100; FPS=30; W,H=1080,1920; rng=np.random.default_rng(4)
+E=edl.CURAT if W_=="curat" else edl.TIKTOK; E=dict(E,end=("POVESTEA COMPLETĂ","E PE CANAL")) if W_=="tiktok_yt" else E; WV=json.load(open("shorts/voce.json")); SR=44100; FPS=30; W,H=1080,1920; rng=np.random.default_rng(4)
 def load(p): return np.frombuffer(subprocess.check_output(["ffmpeg","-v","error","-i",p,"-ac","1","-ar",str(SR),"-f","f32le","-"]),np.float32).astype(np.float64)
 def loud(x):
     e=np.sqrt(np.convolve(x*x,np.ones(2205)/2205,"same")); q=e[e>e.max()*.12]; return 20*np.log10(np.sqrt(np.mean(q**2))+1e-9)
@@ -76,12 +76,16 @@ def mix():
     m=getattr(HT,"vault_run")(TOT+9)[:N]; m=m*10**((-16-me.integrated_loudness(m))/20); du=fftconvolve(act,np.ones(int(.3*SR))/int(.3*SR),"same").clip(0,1); m=fades(m,.02,.5)*10**((-10.5+4*(1-du))/20)
     q=np.arange(int(2.2*SR))/SR; f=34+38*np.exp(-q*8); h=np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-q*2.6)*np.minimum(1,q/.006); h=np.tanh(h*1.8)*.6
     for c in HIT: put(fx,h,c-.02,.55)
-    S=[("hammer_crate",0,edl.HIT0-.05,-15),("train_pass","s_train",0,-22),("steps_ballast","s_guards",0,-29),("wagon_door","s_door",.05,-25),("tick","s_tv",.1,-36),("police_radio","s_agents",0,-30),("cart","s_cart",0,-27),("phone_line","s_news",0,-38),("tick","s_palm",.2,-33)]
+    S=([] if W_=="curat" else [("hammer_crate",0,edl.HIT0-.05,-15),("tick","s_palm",.2,-33)])+[("train_pass","s_train",0,-22),("steps_ballast","s_guards",0,-29),("wagon_door","s_door",.05,-25),("tick","s_tv",.1,-36),("police_radio","s_agents",0,-30),("cart","s_cart",0,-27),("phone_line","s_news",0,-38)]
     for n,w,o,lv in S:
-        q=[x for x in SH if x["id"]==w] if w else [SH[0]]; x=q[0]; y=load(f"{A}/sfx/{n}.mp3")[:int((x["b"]-x["a"]+.5)*SR)]; y=fades(y,.004,min(.35,len(y)/SR/3)); y*=10**((lv-loud(y))/20); put(fx,y,x["a"]+o)
+        q=[x for x in SH if x["id"].replace("_n","")==w] if w else [SH[0]]
+        if not q: continue
+        x=q[0]; y=load(f"{A}/sfx/{n}.mp3")[:int((x["b"]-x["a"]+.5)*SR)]; y=fades(y,.004,min(.35,len(y)/SR/3)); y*=10**((lv-loud(y))/20); put(fx,y,x["a"]+o)
     y=load(f"{A}/sfx/crate_ballast.mp3")[:int(1.1*SR)]; y=fades(y,.003,.4); y*=10**((-20-loud(y))/20); c0=next(x for x in SH if x["id"]=="r_cade_v")
-    for o,g in((1.30,1.),(2.75,.9),(3.85,1.)): put(fx,y,c0["a"]+o-c0["ss"],g)
-    y=load(f"{A}/sfx/hammer_crate.mp3")[:int(.9*SR)]; y=fades(y,.003,.3); y*=10**((-19-loud(y))/20); put(fx,y,cue(SEG[0],"ciocanul")+.08)
+    for c0 in [x for x in SH if x["id"]=="r_cade_v"]:
+        for o,g in((1.30,1.),(2.75,.9),(3.85,1.)):
+            if 0<=o-c0["ss"]<c0["b"]-c0["a"]: put(fx,y,c0["a"]+o-c0["ss"],g)
+    y=load(f"{A}/sfx/hammer_crate.mp3")[:int(.9*SR)]; y=fades(y,.003,.3); y*=10**((-19-loud(y))/20); (put(fx,y,cue(SEG[0],"ciocanul")+.08) if W_!="curat" else None)
     q=np.arange(int(1.7*SR))/SR; y=bp(rng.normal(size=len(q)),70,900)*(.35+.65*(.5+.5*np.sin(2*np.pi*11.5*q))**3); y=fades(y,.15,.5); y*=10**((-27-loud(y))/20); put(fx,y,next(x for x in SH if x["id"]=="s_heli")["a"]-.1)
     for i,x in enumerate(SH):
         if i and i%3==0: y=load(f"{A}/sfx/whoosh.mp3")[:int(.7*SR)]; y=fades(y,.01,.3); y*=10**((-31-loud(y))/20); put(fx,y,x["a"]-.22)
