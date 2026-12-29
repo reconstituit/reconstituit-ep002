@@ -117,7 +117,7 @@ def zece(c,t,d,T):
 def harta1(c,t,d,T):
     a=eo(t/.4); u=eo(t/d); P=cam((25.72-.05*u,44.70+.01*u),478+12*u); harta(c,P,a); drum(c,P,0,1,INK,.22*a,4,False)
     q=at(T,"b1","refaci",2.4); k=1-eo(pr(t,.35,max(1.2,d-1.0))); drum(c,P,k,1)
-    loc(c,P,"giurgiu",t,sub="lipsa e descoperită",col=RED); loc(c,P,"predeal",t-1.7,"PREDEAL",al="r",z=40,r=6); loc(c,P,"zarnesti",t-2.1,sub="de aici pleacă trenul",al="r",col=ORG); x,y=P(*LOC["buc"][:2]); circ(c,x,y,26,INK,.10*a); text(c,"București",x+36,y+12,40,GREY,a,MD); text(c,"BULGARIA",P(27.05,43.93)[0],P(27.05,43.93)[1],44,GREY,.7*a,SB,"c",8); schema(c,a)
+    loc(c,P,"giurgiu",t,sub="lipsa e descoperită",col=RED); loc(c,P,"predeal",t-1.7,"PREDEAL",al="l",z=40,r=6); loc(c,P,"zarnesti",t-2.1,sub="de aici pleacă trenul",al="r",col=ORG); x,y=P(*LOC["buc"][:2]); circ(c,x,y,26,INK,.10*a); text(c,"București",x+36,y+12,40,GREY,a,MD); text(c,"BULGARIA",P(27.05,43.93)[0],P(27.05,43.93)[1],44,GREY,.7*a,SB,"c",8); schema(c,a)
 def racheta(c,t,d,T):
     a=eo(t/.4); y=560; x0,x1=300,1500; c.save(); c.translate(0,-6*eo(t/d))
     c.new_path(); c.rectangle(x0,y-46,x1-x0-170,92); c.set_source_rgba(.62,.66,.70,.30*a); c.fill_preserve(); c.set_source_rgba(*INK,a); c.set_line_width(3); c.stroke()
