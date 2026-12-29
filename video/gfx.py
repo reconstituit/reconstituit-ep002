@@ -200,7 +200,7 @@ def kile2(c,t,d,T):
     for k in range(20): fuze(c,x0+42+k*37.5,y-56,.72,ORG,eo((cl(t/1.2)*28-k)/8))
     text(c,"20 de focoase",x0,y+226,66,ORG,p,B); text(c,"~14 kg",x0,y+292,58,INK,p,SB); text(c,"lemn și tablă",x0+wd,y+226,66,(.70,.76,.60),z,B,"r"); text(c,"~11 kg",x0+wd,y+292,58,INK,z,SB,"r")
 def peste100(c,t,d,T):
-    a=eo(t/.35); u=eo(t/d); P=cam((25.62,44.24-.04*u),900); harta(c,P,a); drum(c,P,0,pz("chitila"),INK,.35*a,4,False); e=drum(c,P,pz("chitila"),pz("chitila")+(1-pz("chitila"))*eo(pr(t,.2,2.2)),ORG); circ(c,*e,14,INK,1); loc(c,P,"chitila",t+1,sub="ușa se deschide",col=ORG,z=60,dy=-30); loc(c,P,"giurgiu",t-2.1,sub="cineva observă",col=RED,z=60); text(c,"PESTE",170,430,80,INK,eo(pr(t,.4,.3)),SB,tr=4); text(c,"100 km",160,610,220,ORG,eo(pr(t,.5,.35)),B); text(c,"dacă procurorii au dreptate",170,680,52,INK,eo(pr(t,.8,.35)),MD); schema(c,a)
+    a=eo(t/.35); u=eo(t/d); P=cam((25.62,44.24-.04*u),900); harta(c,P,a); drum(c,P,0,pz("chitila"),INK,.35*a,4,False); e=drum(c,P,pz("chitila"),pz("chitila")+(1-pz("chitila"))*max(.01,eo(pr(t,.2,2.2))),ORG); circ(c,*e,14,INK,1); loc(c,P,"chitila",t+1,sub="ușa se deschide",col=ORG,z=60,dy=-30); loc(c,P,"giurgiu",t-2.1,sub="cineva observă",col=RED,z=60); text(c,"PESTE",170,430,80,INK,eo(pr(t,.4,.3)),SB,tr=4); text(c,"100 km",160,610,220,ORG,eo(pr(t,.5,.35)),B); text(c,"dacă procurorii au dreptate",170,680,52,INK,eo(pr(t,.8,.35)),MD); schema(c,a)
 def neaflat(c,t,d,T):
     a=eo(t/.35)
     for i,(s,u) in enumerate((("SUSPECȚII","unul trimis în judecată, minor"),("JANDARMII","trimiși în judecată, 2013"))):
