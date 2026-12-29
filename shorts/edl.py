@@ -36,4 +36,18 @@ FOCHIST=dict(name="fochistul",speed=1.08,head=("10 LUNI ÎNCHIS","PENTRU UN FURT
 ("f_h4",0,14,"Abia în septembrie, judecătorii militari îi achită definitiv pe cei trei de acuzația de furt.",[("k_exit",.5,1.0,1.08,1.0),("k_exit",.5,1.35,1.5,1.0,"definitiv",2.0)],{"note":"Au rămas condamnări pentru călcarea consemnului."}),
 ("f_i1",0,15,"Fochistul a dat statul în judecată. A cerut 500.000 de euro. A primit zece mii.",[("k_cold",.5,1.0,1.08,1.0),("k_money",.5,1.0,1.12,1.0,"cerut"),("k_cold",.5,1.35,1.5,1.0,"primit",.8)],{"end":1}),
 ])
+# „Trenul” (proprietarul, 29 dec 2026, 21:08): pornește direct cu trenul în mers, oamenii și mecanicul
+TREN=dict(name="trenul",speed=1.07,head=("L-AU JEFUIT","CU 10 JANDARMI LA BORD"),end=("POVESTEA COMPLETĂ","E PE CANAL"),seg=[
+("m1",0,99,"Un tren cu focoase de rachetă. Zece jandarmi. Și un mecanic care îl oprește în câmp.",[("r_vine_v",.5,1.0,1.04,1.0,None,1.35),("v_gend",.5,1.0,1.08,1.0,"Zece",.3),("v_mec",.5,1.0,1.08,1.0,"Și",.2)],{"tag":"IULIE 2011 · BRAȘOV–GIURGIU"}),
+("d1",0,99,"La Stănești, lângă linie, așteaptă o mașină. Mecanicul duce spre ea niște canistre.",[("v_mec",.5,1.35,1.5,1.0,None,2.2),("v_cans",.5,1.0,1.1,1.0,"Mecanicul",.1)],{}),
+("d2",0,99,"Jandarmii îl văd. Își notează numărul mașinii. Și atât.",[("v_nota",.5,1.0,1.12,1.0,None,.2)],{}),
+("X1",0,0,"E rupt! Veniți repede! Aici!",[("s_door",.5,1.0,1.12,1.0,None,.3)],{"dlg":1}),
+("m2",0,99,"La capătul drumului, ușa vagonului 13 e deschisă. Dinăuntru lipsesc patru lăzi.",[("r_langa_v",.5,1.0,1.04,1.0,None,.2),("s_door",.5,1.5,1.7,1.0,"Dinăuntru",2.2)],{"big":("4 LĂZI","CU FOCOASE","patru")}),
+("d3",0,99,"A doua zi, mecanicul recunoaște.",[("v_sapca",.5,1.0,1.06,1.0,None,.1)],{}),
+("d4",0,99,"Am oprit ca să vând motorină.",[("v_sapca",.5,1.35,1.5,1.0,None,1.6)],{"dlg":1}),
+("d10",0,99,"Motorina explică oprirea. Nu explică furtul.",[("r_vine_v",.5,1.0,1.03,1.0,None,.2),("r_cade_v",.5,1.0,1.05,1.0,"Nu",.7)],{}),
+("s4",0,99,"După un an, procurorii spun cine ar fi fost hoții. Doi frați.",[("s_cart",.5,1.0,1.08,1.0),("s_cart",.5,1.4,1.5,1.0,"Doi",2.4)],{}),
+("h11",0,5,"Unul avea 15 ani. Celălalt, 12.",[("s_cart",.5,1.75,2.0,1.0,None,3.2)],{"ani":1}),
+("s5",0,99,"Ce au furat au aflat abia a doua zi. De la televizor.",[("s_news",.5,1.0,1.12,1.0)],{"end":1}),
+])
 HIT0=.17   # clipa în care ciocanul atinge lada
