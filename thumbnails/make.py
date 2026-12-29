@@ -15,6 +15,8 @@ def go(n,im,T):
             c.set_source_rgba(0,0,0,1); c.set_line_width(z*(.13 if sh else .055)); c.stroke_preserve(); c.set_source_rgba(*((0,0,0) if sh else col),1); c.fill()
     draw(True); s.flush(); k=cv2.GaussianBlur(a[...,3],(0,0),13).astype(np.float32)/255; im=(im*(1-.80*k)[...,None]).astype(np.uint8)
     c.set_operator(cairo.OPERATOR_CLEAR); c.paint(); c.set_operator(cairo.OPERATOR_OVER); draw(False); s.flush(); al=a[...,3:4].astype(np.float32)/255; out=(im*(1-al)+a[...,:3]).clip(0,255).astype(np.uint8); cv2.imwrite(f"thumbnails/ep002_{n}.jpg",out,[1,94])
-go("1_vagon",shade(base("a.jpg",.75,.75,.97,.56,1.35),300,330,620,480,.35),[("JAF ÎN",44,300,196,I,"l"),("TREN",40,548,262,RD,"l")])
-go("2_sigiliu",shade(base("b.jpg",1,.5,1,.60,1.25),250,330,560,520,.4),[("VAGONUL",36,300,168,I,"l"),("13",40,610,330,RD,"l")])
-go("3_focoase",shade(base("c.jpg",.5,.3,1,.56,1.3),380,90,760,200,.4),[("80",30,192,186,RD,"l"),("DE FOCOASE",244,192,116,I,"l")])
+def low(im,y0=430,a=.72):   # jos mai întunecat, sub titlu
+    k=1-a*np.clip((np.arange(H,dtype=np.float32)-y0)/(H-y0),0,1)**.8; return (im*k[:,None,None]).clip(0,255).astype(np.uint8)
+go("4_veniti",low(base("striga_c.jpg",0,.15,1,.72,1.18)),[("VENIȚI",26,640,226,I,"l"),("REPEDE!",1254,640,226,RD,"r")])
+go("5_erupt",low(base("striga_a.jpg",0,0,1,.72,1.18),400,.6),[("E RUPT!",1250,640,280,RD,"r")])
+go("6_lazi",low(base("striga_c.jpg",0,.15,1,.72,1.18)),[("LIPSESC",26,646,212,I,"l"),("4 LĂZI!",1254,646,212,RD,"r")])
