@@ -26,3 +26,7 @@ Scenele sunt reconstituite după faptele din presă. Versiunea despre furt e cea
 
 **Zece jandarmi** (38 s; TikTok, fără arme sau focoase; copertă `cover-zece.jpg`). Se ține până se vede dacă „Fochistul” primește vizualizări.
 TikTok: Zece jandarmi păzeau trenul. Și totuși, l-au jefuit. Episodul complet e pe YouTube: Reconstituit #tren #romania #documentar #cazreal #povestireale
+
+**Trenul** (42 s; YouTube Short „Trenul YouTube Short.mp4”; pornește cu trenul în mers, jandarmii și mecanicul în cabină; `build.py tren`)
+YouTube, titlu: L-au jefuit cu 10 jandarmi la bord #shorts
+YouTube, descriere: Iulie 2011. Un tren cu focoase de rachetă, zece jandarmi și un mecanic care oprește în câmp. Povestea completă: https://youtu.be/YzIQJ-E-KVM / Scenele sunt reconstituite după faptele din presă. Versiunea despre furt e cea a procurorilor.
