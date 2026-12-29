@@ -1,9 +1,7 @@
-# Ep. 002: pachet YouTube (propuneri, nimic ales)
+# Ep. 002: pachet YouTube 
 
-**Titluri:**
-1. **Jaful din vagonul 13: Cum au dispărut 80 de focoase dintr-un tren păzit** (recomandat: numele poveștii + „Cum…”, formula care merge la canalele mici românești pe jafuri)
-2. Jaful din vagonul 13: Au furat focoase de rachetă fără să știe
-3. Cum au furat 80 de focoase din spatele a 10 jandarmi
+**TITLU ALES (proprietarul, 29 dec, 13:57): Cum au jefuit un tren păzit de jandarmi**
+Fără să spunem în titlu ce s-a furat (13:55).
 
 **Miniatura aleasă (proprietarul, 29 dec, 12:12): `thumbnails/ep002_5_erupt.jpg` „E RUPT!”, fără test A/B.**
 
