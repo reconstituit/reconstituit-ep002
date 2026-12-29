@@ -18,7 +18,7 @@ def go(n,im,T):
 def low(im,y0=430,a=.72):   # jos mai întunecat, sub titlu
     k=1-a*np.clip((np.arange(H,dtype=np.float32)-y0)/(H-y0),0,1)**.8; return (im*k[:,None,None]).clip(0,255).astype(np.uint8)
 go("4_veniti",low(base("striga_c.jpg",0,.15,1,.72,1.18)),[("VENIȚI",26,640,226,I,"l"),("REPEDE!",1254,640,226,RD,"r")])
-go("5_erupt",low(base("striga_a.jpg",0,0,1,.72,1.18),400,.6),[("E RUPT!",1250,640,280,RD,"r")])
+go("5_erupt",low(base("striga_a.jpg",0,0,1,.72,1.18),400,.6),[("E RUPT!",1250,598,280,RD,"r")])
 go("6_lazi",low(base("striga_c.jpg",0,.15,1,.72,1.18)),[("LIPSESC",26,646,212,I,"l"),("4 LĂZI!",1254,646,212,RD,"r")])
 # 29 dec, 13:58: fapta în plină acțiune (ca la videourile care prind acum)
 go("7_lada",shade(base("d8_throw.jpg",.62,.45,.74,.55,1.25),200,360,620,520,.55),[("80 DE",36,190,165,I,"l"),("FOCOASE",36,365,165,RD,"l")])
