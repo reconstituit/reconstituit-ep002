@@ -5,7 +5,7 @@
 2. Jaful din vagonul 13: Au furat focoase de rachetă fără să știe
 3. Cum au furat 80 de focoase din spatele a 10 jandarmi
 
-**Miniaturi (de ales):** `thumbnails/ep002_1_vagon.jpg` „JAF ÎN TREN” (recomandată), `ep002_2_sigiliu.jpg` „VAGONUL 13”, `ep002_3_focoase.jpg` „80 DE FOCOASE”
+**Miniatura aleasă (proprietarul, 29 dec, 12:12): `thumbnails/ep002_5_erupt.jpg` „E RUPT!”, fără test A/B.**
 
 **Ce se apasă acum pe temă (citit 29 dec 2026, 05:00):** nesom „«Balena ucigașă»: Secretul hoților de trenuri din România”, 90k în 4 zile: noapte, un om cocoțat pe vagon, două cuvinte uriașe, alb + roșu („JEFUIESC TRENURI”). Euronews „Trenuri atacate în timp ce erau în mișcare”: 16k într-o lună.
 
