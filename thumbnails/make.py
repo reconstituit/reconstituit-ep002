@@ -17,4 +17,4 @@ def go(n,im,T):
     c.set_operator(cairo.OPERATOR_CLEAR); c.paint(); c.set_operator(cairo.OPERATOR_OVER); draw(False); s.flush(); al=a[...,3:4].astype(np.float32)/255; out=(im*(1-al)+a[...,:3]).clip(0,255).astype(np.uint8); cv2.imwrite(f"thumbnails/ep002_{n}.jpg",out,[1,94])
 go("1_vagon",shade(base("a.jpg",.75,.75,.97,.56,1.35),300,330,620,480,.35),[("JAF ÎN",44,300,196,I,"l"),("TREN",40,548,262,RD,"l")])
 go("2_sigiliu",shade(base("b.jpg",1,.5,1,.60,1.25),250,330,560,520,.4),[("VAGONUL",36,300,168,I,"l"),("13",40,610,330,RD,"l")])
-go("3_focoase",shade(base("c.jpg",.5,.3,1,.56,1.3),380,90,760,200,.4),[("80",30,196,186,RD,"l"),("DE FOCOASE",246,196,140,I,"l")])
+go("3_focoase",shade(base("c.jpg",.5,.3,1,.56,1.3),380,90,760,200,.4),[("80",30,192,186,RD,"l"),("DE FOCOASE",244,192,116,I,"l")])
