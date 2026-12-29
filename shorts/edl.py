@@ -1,8 +1,8 @@
 """Montajul vertical „ciocanul” (TikTok, Instagram). Segment: (replică, primul cuvânt, ultimul [incl.], textul afișat, [planuri], opțiuni).
 Plan: (clip, x 0..1, zoom de start, zoom de final, pondere, cuvântul de la care începe). Toate cadrele sunt native pe vertical."""
-SS=dict(s_hammer=0.,s_open=.3)   # de unde se citește clipul
+SS=dict(s_hammer=1.21,s_open=.3)   # de unde se citește clipul
 TIKTOK=dict(name="tiktok_ciocanul",speed=1.06,head=("FOCOASE DE RACHETĂ","LOVITE CU CIOCANUL"),end=("EPISODUL COMPLET","PE YOUTUBE: RECONSTITUIT"),seg=[
-("s1",0,99,"Într-o ladă plină cu focoase de rachetă, cineva lovește cu ciocanul. Și habar n-are ce e înăuntru.",[("s_hammer",.5,1.0,1.06,1.0),("s_open",.5,1.0,1.12,1.0,"focoase"),("s_hammer",.5,1.35,1.5,1.0,"cineva",1.6),("s_palm",.5,1.0,1.12,1.0,"Și")],{}),
+("s1",0,99,"Într-o ladă plină cu focoase de rachetă, cineva lovește cu ciocanul. Și habar n-are ce e înăuntru.",[("s_hammer",.5,1.0,1.06,1.0),("s_open",.5,1.0,1.12,1.0,"focoase"),("s_hammer",.5,1.35,1.5,1.0,"cineva",.95),("s_palm",.5,1.0,1.12,1.0,"Și")],{}),
 ("s2",0,99,"Vara lui 2011. Dintr-un tren păzit de zece jandarmi dispar 80 de focoase.",[("s_train",.5,1.0,1.05,1.0),("s_guards",.5,1.0,1.08,1.0,"păzit"),("s_door",.5,1.0,1.1,1.0,"dispar")],{"big":("80","DE FOCOASE","80"),"tag":"IULIE 2011 · BRAȘOV–GIURGIU"}),
 ("h7",0,8,"O ladă cade pe pietre. Apoi încă una. Patru.",[("r_cade_v",.5,1.0,1.04,1.0)],{}),
 ("X1",0,0,"E rupt! Veniți repede! Aici!",[("s_door",.5,1.45,1.6,1.0,None,1.7)],{"dlg":1}),
@@ -36,4 +36,4 @@ FOCHIST=dict(name="fochistul",speed=1.08,head=("10 LUNI ÎNCHIS","PENTRU UN FURT
 ("f_h4",0,14,"Abia în septembrie, judecătorii militari îi achită definitiv pe cei trei de acuzația de furt.",[("k_exit",.5,1.0,1.08,1.0)],{"note":"Au rămas condamnări pentru călcarea consemnului."}),
 ("f_i1",0,15,"Fochistul a dat statul în judecată. A cerut 500.000 de euro. A primit zece mii.",[("k_cold",.5,1.0,1.08,1.0),("k_money",.5,1.0,1.12,1.0,"A")],{"end":1}),
 ])
-HIT0=.30   # clipa în care ciocanul atinge lada
+HIT0=.17   # clipa în care ciocanul atinge lada
